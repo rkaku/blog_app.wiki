@@ -1,10 +1,12 @@
-##### yarn add --dev jest babel-jest babel-preset-env babel-preset-react react-test-renderer
+##### yarn add --dev jest react-test-renderer
+
+##### yarn add --dev babel-jest babel-preset-env babel-preset-react
 
 ##### yarn add --dev enzyme enzyme-adapter-react-16 enzyme-to-json
 
-##### yarn add  ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
+##### yarn add --dev ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
 
-##### yarn add babel-plugin-transform-es2015-modules-commonjs
+##### yarn add --dev babel-plugin-transform-es2015-modules-commonjs babel-polyfill
 
 ##### yarn add eslint-plugin-jest
 
