@@ -6,6 +6,8 @@
 
 ##### yarn add babel-plugin-transform-es2015-modules-commonjs
 
+##### yarn add eslint-plugin-jest
+
 ```js
 // Link.react.test.js
 import React from 'react';
