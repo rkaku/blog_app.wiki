@@ -1,6 +1,8 @@
-### yarn add --dev jest babel-jest babel-preset-env babel-preset-react react-test-renderer
+##### yarn add --dev jest babel-jest babel-preset-env babel-preset-react react-test-renderer
 
-### yarn add --dev enzyme enzyme-adapter-react-16
+##### yarn add --dev enzyme enzyme-adapter-react-16 enzyme-to-json
+
+##### yarn add  ts-jest
 
 ```js
 // Link.react.test.js
