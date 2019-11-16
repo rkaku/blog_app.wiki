@@ -2,7 +2,7 @@
 
 ##### yarn add --dev enzyme enzyme-adapter-react-16 enzyme-to-json
 
-##### yarn add  ts-jest
+##### yarn add  ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
 
 ```js
 // Link.react.test.js
