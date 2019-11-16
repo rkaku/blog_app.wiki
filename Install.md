@@ -4,6 +4,8 @@
 
 ##### yarn add  ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
 
+##### yarn add babel-plugin-transform-es2015-modules-commonjs
+
 ```js
 // Link.react.test.js
 import React from 'react';
