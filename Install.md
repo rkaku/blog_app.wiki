@@ -8,6 +8,8 @@
 
 ##### yarn add eslint-plugin-jest
 
+##### yarn add mock-local-storage
+
 ```js
 // Link.react.test.js
 import React from 'react';
